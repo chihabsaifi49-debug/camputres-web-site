@@ -1,0 +1,33 @@
+.i{
+    border-radius: 10px;
+    width: 180px;
+    height: 100px;
+    box-shadow: 0 13PX 20px rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+}
+
+.images img {
+  width: 150px;
+}
+
+
+
+*{
+    background-color: rgb(138, 138, 138);
+}
+
+.camputre {
+    justify-content: center;
+    align-items: center;
+}
+
+.images  {
+  width: 150px;
+  height: auto;
+  transform: scale(1.1);
+}
+
+h3:hover{
+   color: white;
+}
